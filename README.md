@@ -5,7 +5,7 @@ Back-End Developer
 ------------------
 
 * 🌍  I'm based in Brazil
-* ✉️  You can contact me at [josczesnygmail.com](mailto:josczesnygmail.com)
+* ✉️  You can contact me at [jonasmccszesnygmail.com](mailto:jonasmccszesnygmail.com)
 * 🧠  I'm learning AI
 
 ### Skills
