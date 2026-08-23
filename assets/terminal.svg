@@ -1,1 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420"> <style> .bg { fill:#050505; } text { font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", monospace; font-size:15px; } .prompt { fill:#b8cc52; } .host { fill:#7aa2f7; } .text { fill:#c7c7c7; } .dim { fill:#707070; } .path { fill:#89b4fa; } .good { fill:#9ece6a; } .warn { fill:#e0af68; } .cursor { fill:#d0d0d0; animation:blink .9s steps(1) infinite; } @keyframes blink { 0%,48% { opacity:1; } 49%,100% { opacity:0; } } .block { opacity:0; } .b1 { animation:b1 14s linear infinite; } .b2 { animation:b2 14s linear infinite; } .b3 { animation:b3 14s linear infinite; } .b4 { animation:b4 14s linear infinite; } @keyframes b1 { 0%,4% { opacity:0 } 5%,100% { opacity:1 } } @keyframes b2 { 0%,27% { opacity:0 } 28%,100% { opacity:1 } } @keyframes b3 { 0%,51% { opacity:0 } 52%,100% { opacity:1 } } @keyframes b4 { 0%,75% { opacity:0 } 76%,100% { opacity:1 } } .scan1 { animation:scan1 14s steps(1) infinite; } @keyframes scan1 { 0%,75% { opacity:0 } 76%,78% { opacity:1 } 79%,81% { opacity:0 } 82%,84% { opacity:1 } 85%,87% { opacity:0 } 88%,90% { opacity:1 } 91%,100% { opacity:0 } } </style> <rect class="bg" width="920" height="420"/> <!-- command 1 --> <g class="block b1"> <text x="25" y="38"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~</tspan> <tspan class="prompt">]$</tspan> <tspan class="text"> uname -srmo</tspan> </text> <text x="25" y="64" class="text"> Linux 6.12.10-arch1-1 x86_64 GNU/Linux </text> </g> <!-- command 2 --> <g class="block b2"> <text x="25" y="105"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~</tspan> <tspan class="prompt">]$</tspan> <tspan class="text"> docker ps --format "table {{.Names}}\t{{.Status}}"</tspan> </text> <text x="25" y="131" class="dim"> NAMES STATUS </text> <text x="25" y="155"> <tspan class="text">api</tspan> <tspan dx="157" class="good">Up 3 hours</tspan> </text> <text x="25" y="179"> <tspan class="text">postgres</tspan> <tspan dx="117" class="good">Up 3 hours</tspan> </text> <text x="25" y="203"> <tspan class="text">worker</tspan> <tspan dx="133" class="good">Up 3 hours</tspan> </text> </g> <!-- command 3 --> <g class="block b3"> <text x="25" y="244"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~/lab</tspan> <tspan class="prompt">]$</tspan> <tspan class="text"> file sample.bin</tspan> </text> <text x="25" y="270"> <tspan class="text">sample.bin: </tspan> <tspan class="warn">PE32+ executable (console) x86-64, for MS Windows</tspan> </text> <text x="25" y="302"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~/lab</tspan> <tspan class="prompt">]$</tspan> <tspan class="text"> sha256sum sample.bin</tspan> </text> <text x="25" y="328" class="dim"> 3b7f63a41b726916f11dd67e13c092a28ef58aa973b217f7417837029dce210a sample.bin </text> </g> <!-- command 4 --> <g class="block b4"> <text x="25" y="368"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~/lab</tspan> <tspan class="prompt">]$</tspan> <tspan class="text"> xxd -l 16 sample.bin</tspan> </text> <text x="25" y="394" class="scan1"> <tspan class="dim">00000000:</tspan> <tspan class="text"> 4d5a 9000 0300 0000 0400 0000 ffff 0000</tspan> <tspan class="dim"> MZ..............</tspan> </text> </g> <!-- active prompt --> <text x="25" y="410"> <tspan class="prompt">[</tspan> <tspan class="host">jonas@arch</tspan> <tspan class="prompt"> </tspan> <tspan class="path">~</tspan> <tspan class="prompt">]$</tspan> </text> <rect class="cursor" x="151" y="398" width="9" height="16"/> </svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="500"
+     viewBox="0 0 1000 500">
+
+<style>
+  .bg { fill:#050505; }
+
+  text {
+    font-family:"JetBrains Mono","Fira Code","Cascadia Code",monospace;
+    font-size:15px;
+  }
+
+  .user { fill:#8ec07c; }
+  .host { fill:#83a598; }
+  .path { fill:#d3869b; }
+  .cmd  { fill:#d5c4a1; }
+  .out  { fill:#bdae93; }
+  .dim  { fill:#665c54; }
+  .key  { fill:#fabd2f; }
+  .val  { fill:#8ec07c; }
+  .blue { fill:#83a598; }
+
+  .cursor {
+    fill:#d5c4a1;
+    animation: blink .85s steps(1) infinite;
+  }
+
+  @keyframes blink {
+    0%,48% { opacity:1; }
+    49%,100% { opacity:0; }
+  }
+
+  .s1,.s2,.s3,.s4,.s5 {
+    opacity:0;
+  }
+
+  .s1 { animation:s1 18s linear infinite; }
+  .s2 { animation:s2 18s linear infinite; }
+  .s3 { animation:s3 18s linear infinite; }
+  .s4 { animation:s4 18s linear infinite; }
+  .s5 { animation:s5 18s linear infinite; }
+
+  @keyframes s1 {
+    0%,3% {opacity:0}
+    4%,100% {opacity:1}
+  }
+
+  @keyframes s2 {
+    0%,20% {opacity:0}
+    21%,100% {opacity:1}
+  }
+
+  @keyframes s3 {
+    0%,40% {opacity:0}
+    41%,100% {opacity:1}
+  }
+
+  @keyframes s4 {
+    0%,61% {opacity:0}
+    62%,100% {opacity:1}
+  }
+
+  @keyframes s5 {
+    0%,81% {opacity:0}
+    82%,100% {opacity:1}
+  }
+</style>
+
+<rect class="bg" width="1000" height="500"/>
+
+<!-- WHOAMI -->
+
+<g class="s1">
+
+<text x="28" y="38">
+  <tspan class="user">jonas</tspan>
+  <tspan class="dim">@</tspan>
+  <tspan class="host">arch</tspan>
+  <tspan class="dim">:</tspan>
+  <tspan class="path">~</tspan>
+  <tspan class="dim">$ </tspan>
+  <tspan class="cmd">whoami</tspan>
+</text>
+
+<text x="28" y="67" class="out">
+  Jonas Sczesny — Back-End Developer
+</text>
+
+</g>
+
+
+<!-- ABOUT -->
+
+<g class="s2">
+
+<text x="28" y="108">
+  <tspan class="user">jonas</tspan>
+  <tspan class="dim">@</tspan>
+  <tspan class="host">arch</tspan>
+  <tspan class="dim">:</tspan>
+  <tspan class="path">~</tspan>
+  <tspan class="dim">$ </tspan>
+  <tspan class="cmd">cat ~/about</tspan>
+</text>
+
+<text x="28" y="138">
+  <tspan class="key">focus      </tspan>
+  <tspan class="out">backend systems, artificial intelligence, information security</tspan>
+</text>
+
+<text x="28" y="165">
+  <tspan class="key">interests  </tspan>
+  <tspan class="out">malware analysis, reverse engineering, automation, security research</tspan>
+</text>
+
+<text x="28" y="192">
+  <tspan class="key">systems    </tspan>
+  <tspan class="out">Arch Linux, Whonix, Linux servers, containers</tspan>
+</text>
+
+</g>
+
+
+<!-- STACK -->
+
+<g class="s3">
+
+<text x="28" y="237">
+  <tspan class="user">jonas</tspan>
+  <tspan class="dim">@</tspan>
+  <tspan class="host">arch</tspan>
+  <tspan class="dim">:</tspan>
+  <tspan class="path">~</tspan>
+  <tspan class="dim">$ </tspan>
+  <tspan class="cmd">cat ~/stack</tspan>
+</text>
+
+<text x="28" y="267">
+  <tspan class="blue">backend   </tspan>
+  <tspan class="out">Python  FastAPI  PostgreSQL  REST APIs</tspan>
+</text>
+
+<text x="28" y="294">
+  <tspan class="blue">ai        </tspan>
+  <tspan class="out">LLMs  RAG  embeddings  TensorFlow  automation</tspan>
+</text>
+
+<text x="28" y="321">
+  <tspan class="blue">infra     </tspan>
+  <tspan class="out">Docker  Linux  Bash  Git</tspan>
+</text>
+
+<text x="28" y="348">
+  <tspan class="blue">security  </tspan>
+  <tspan class="out">network analysis  malware analysis  reverse engineering</tspan>
+</text>
+
+</g>
+
+
+<!-- CURRENT WORK -->
+
+<g class="s4">
+
+<text x="28" y="393">
+  <tspan class="user">jonas</tspan>
+  <tspan class="dim">@</tspan>
+  <tspan class="host">arch</tspan>
+  <tspan class="dim">:</tspan>
+  <tspan class="path">~/dev</tspan>
+  <tspan class="dim">$ </tspan>
+  <tspan class="cmd">cat current_work</tspan>
+</text>
+
+<text x="28" y="423" class="out">
+  building back-end systems, AI integrations, RAG pipelines and process automation
+</text>
+
+</g>
+
+
+<!-- FINAL PROMPT -->
+
+<g class="s5">
+
+<text x="28" y="470">
+  <tspan class="user">jonas</tspan>
+  <tspan class="dim">@</tspan>
+  <tspan class="host">arch</tspan>
+  <tspan class="dim">:</tspan>
+  <tspan class="path">~</tspan>
+  <tspan class="dim">$</tspan>
+</text>
+
+<rect class="cursor"
+      x="145"
+      y="457"
+      width="9"
+      height="17"/>
+
+</g>
+
+</svg>
