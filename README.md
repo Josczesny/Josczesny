@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Jonas Sczesny terminal">
+  <img src="./assets/blackarch-desktop.svg" width="100%" alt="BlackArch XFCE desktop with Jonas Sczesny’s animated terminal">
 </p>
 
 ## Cisco badges
