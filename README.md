@@ -8,4 +8,5 @@
   <a href="https://www.credly.com/badges/34e5d260-534c-4fe5-b2bf-a677d5530616/public_url"><img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="150" height="150" alt="Introduction to Cybersecurity"></a>
   <a href="https://www.credly.com/badges/81a2acce-db98-4020-800a-63a68b2e7d4b/public_url"><img src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" width="150" height="150" alt="Networking Basics"></a>
   <a href="https://www.credly.com/badges/baca1cb1-cc87-4eba-ad4f-17912f51cece/public_url"><img src="https://images.credly.com/size/340x340/images/88316fe8-5651-4e61-a6be-5be1558f049e/image.png" width="150" height="150" alt="Networking Devices and Initial Configuration"></a>
+  <a href="https://www.credly.com/badges/d652c84e-2e75-4c1a-8109-44095c35feb9/public_url"><img src="https://images.credly.com/size/340x340/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="150" height="150" alt="Endpoint Security"></a>
 </p>
