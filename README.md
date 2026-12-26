@@ -16,7 +16,7 @@
       <tr>
         <td align="center"><a href="https://www.credly.com/badges/aed7fae1-f4a9-4eb0-9820-937bcff197da/public_url"><img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="150" height="150" alt="Network Defense"></a></td>
         <td align="center"><a href="https://www.credly.com/badges/05ce2245-03b6-4299-9293-03185a577f7e/public_url"><img src="https://images.credly.com/size/340x340/images/5d5ac32b-d239-42b8-9665-8a921dc3ab47/image.png" width="150" height="150" alt="Cyber Threat Management"></a></td>
-        <td></td>
+        <td align="center"><a href="https://www.credly.com/badges/553b7447-2151-4da0-8743-f1eba12b9739/public_url"><img src="https://images.credly.com/size/340x340/images/441578ec-c0f3-46cc-95fc-86b27e90cf4f/image.png" width="150" height="150" alt="Junior Cybersecurity Analyst Career Path"></a></td>
         <td></td>
       </tr>
     </tbody>
