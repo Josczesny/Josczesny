@@ -15,7 +15,7 @@
       </tr>
       <tr>
         <td align="center"><a href="https://www.credly.com/badges/aed7fae1-f4a9-4eb0-9820-937bcff197da/public_url"><img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="150" height="150" alt="Network Defense"></a></td>
-        <td></td>
+        <td align="center"><a href="https://www.credly.com/badges/05ce2245-03b6-4299-9293-03185a577f7e/public_url"><img src="https://images.credly.com/size/340x340/images/5d5ac32b-d239-42b8-9665-8a921dc3ab47/image.png" width="150" height="150" alt="Cyber Threat Management"></a></td>
         <td></td>
         <td></td>
       </tr>
